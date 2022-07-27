@@ -1,4 +1,4 @@
 {
   "modelicaVersion": "3.2.3",
-  "dependencies": []
+  "dependencies": [{"libName":"TYPneumatics","projectId":"381","scope":"PUBLIC","version":""]
 }
