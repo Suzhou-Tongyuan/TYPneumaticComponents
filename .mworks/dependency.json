@@ -1,4 +1,4 @@
 {
   "modelicaVersion": "3.2.3",
-  "dependencies": [{"libName":"TYGasMedia","projectId":"388","scope":"PUBLIC","version":""},{"libName":"TYHydraulics","projectId":"397","scope":"PUBLIC","version":""}]
+  "dependencies": [{"libName":"TYGasMedia","projectId":"388","scope":"PUBLIC","version":""},{"libName":"TYPneumatics","projectId":"381","scope":"PUBLIC","version":""}]
 }
