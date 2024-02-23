@@ -1,16 +1,1 @@
-{
-  "dependencies": [
-    {
-      "libName": "TYGasMedia",
-      "projectId": "388",
-      "scope": "PUBLIC",
-      "version": "V2.0.0"
-    },
-	    {
-      "libName": "TYPneumatics",
-      "projectId": "381",
-      "scope": "PUBLIC",
-      "version": "V2.0.0"
-    }
-  ]
-}
+{"dependencies":[{"libName":"TYGasMedia","projectId":"388","scope":"PUBLIC","version":"V2.0.0"},{"libName":"TYPneumatics","projectId":"381","scope":"PUBLIC","version":"V2.0.0"}],"modelicaVersion":"3.2.3"}
