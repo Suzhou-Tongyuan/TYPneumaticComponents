@@ -4,7 +4,7 @@
 
 ## 使用说明
 1.  依赖版本：Modelica 4.0.0.TY.1
-2.  依赖模型库：TYGasMediaV2.0.1、TYPneumaticsV2.0.1
+2.  依赖模型库：TYGasMediaV2.0.1、TYPneumaticsV2.0.2
 
 ## 版本说明
 **V2.3.0, 2025.12.30**
